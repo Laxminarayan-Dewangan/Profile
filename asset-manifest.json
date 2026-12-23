@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Laxminarayan-Dewangan/Profile.git/static/css/main.aa4cf6c0.css",
+    "main.js": "/Laxminarayan-Dewangan/Profile.git/static/js/main.62f0ca4f.js",
+    "static/js/453.47f4ecbb.chunk.js": "/Laxminarayan-Dewangan/Profile.git/static/js/453.47f4ecbb.chunk.js",
+    "index.html": "/Laxminarayan-Dewangan/Profile.git/index.html",
+    "main.aa4cf6c0.css.map": "/Laxminarayan-Dewangan/Profile.git/static/css/main.aa4cf6c0.css.map",
+    "main.62f0ca4f.js.map": "/Laxminarayan-Dewangan/Profile.git/static/js/main.62f0ca4f.js.map",
+    "453.47f4ecbb.chunk.js.map": "/Laxminarayan-Dewangan/Profile.git/static/js/453.47f4ecbb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.aa4cf6c0.css",
+    "static/js/main.62f0ca4f.js"
+  ]
+}
