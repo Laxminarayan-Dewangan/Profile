@@ -37,7 +37,7 @@ function App() {
     <div>
       {/* Navbar */}
       <nav className="navbar">
-        <h2 className="logo">MyPortfolio</h2>
+        <h2 className="logo">Portfolio</h2>
         <ul>
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
